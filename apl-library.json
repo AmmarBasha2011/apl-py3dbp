@@ -1,0 +1,20 @@
+{
+  "name": "py3dbp",
+  "package": "py3dbp",
+  "version": "1.0.0",
+  "title": "مكتبة py3dbp — مكتبة py3dbp للغة APL للغة APL",
+  "description": "مكتبة py3dbp للغة APL. كلمات عربية للغة APL تلف حزمة py3dbp.",
+  "entry": "py3dbp_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "py3dbp"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "py3dbp"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-py3dbp"
+}
