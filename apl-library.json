@@ -3,7 +3,7 @@
  "package": "py3dbp",
  "version": "1.0.0",
  "title": "مكتبة py3dbp للغة APL",
- "description": "مكتبة py3dbp للغة APL. كلمات عربية للغة APL تلف حزمة py3dbp.",
+ "description": "ترتيب الصناديق في حيّز ثلاثي الأبعاد بأسماء عربية: الحسابات والقيود.",
  "entry": "py3dbp_funcs.py",
  "license": "PSF-2.0",
  "python": ">=3.9",
